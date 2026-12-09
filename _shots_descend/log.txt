@@ -1,0 +1,6 @@
+autotest start
+weapon: [b]骨喰みの大鎌 +10[/b]  Ⅱ 鎌  攻撃力 93  速度 x1.43  会心 12%
+mats after craft: { "scrap": 52845, "bone": 25520, "soul": 14680, "nectar": 11760, "core": 402, "void": 40 }
+room 1: layer 0 style descend diff easy/easy W 1500 H 2412 doors 2 plats 10 hazards 3 chests 0
+floor 1 kills 0 hp 291 time 40 state play transparent_frames 0
+run gain: {  }
